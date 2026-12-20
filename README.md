@@ -12,10 +12,6 @@ A lightweight desktop task manager built with Python, Tkinter, and SQLite. It he
 - Validate required titles, supported priorities, and ISO-format due dates (`YYYY-MM-DD`).
 - Use a clean, keyboard-friendly Tkinter interface.
 
-## Screenshot
-
-![Personal Productivity Manager desktop interface](screenshot.png)
-
 ## Requirements
 
 - Python 3.10 or newer.
